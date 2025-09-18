@@ -1,0 +1,16 @@
+pip install {
+	customtkinter
+	geopy
+	pytz
+	Pillow
+	requests
+	timezonefinder
+     }
+
+
+Open weathermap API Key :
+
+5f6843f2f40e5dfb9a82ecca263eb663
+
+username : mnjkbabu@gmail.com
+password : njh@babu
